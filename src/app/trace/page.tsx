@@ -15,10 +15,10 @@ function TraceContent() {
         let iframeUrl = '';
 
         if (productId && orgId) {
-            iframeUrl = 'https://www.taas.tralexho.com?org_id=' + encodeURIComponent(orgId)
+            iframeUrl = 'https://www.taas-trace.tralexho.com?org_id=' + encodeURIComponent(orgId)
                 + '&product_id=' + encodeURIComponent(productId);
         } else if (traceId) {
-            iframeUrl = 'https://www.taas.tralexho.com?trace_item_id=' + encodeURIComponent(traceId);
+            iframeUrl = 'https://www.taas-trace.tralexho.com?trace_item_id=' + encodeURIComponent(traceId);
         }
 
         if (iframeUrl && iframeRef.current) {
